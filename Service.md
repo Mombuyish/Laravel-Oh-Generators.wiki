@@ -22,4 +22,7 @@ class UserService extends Service
     //
 }
 ```
+
+You can see abstract useful methods.
+
 [Abstract Service](https://github.com/Mombuyish/Laravel-Oh-Generators/wiki/Abstract-Service)
