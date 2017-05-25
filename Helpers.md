@@ -14,8 +14,8 @@ format(request(), UserFormatter::class, $data);
 ```
 
 ## transform($instance, $attributes, $method = 'transform')
-$instance => Transformer class.
-$attributes => Need transform data, maybe array or collection etc.
+* $instance => Transformer class.
+* $attributes => Need transform data, maybe array or collection etc.
 * $method => You can customize method, it's transform by default.
 
 ## Example
