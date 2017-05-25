@@ -1,7 +1,7 @@
 It can be generating class presenter.
 
 ```
-    $ php artisan make:transformer UserPresenter
+    $ php artisan make:presenter UserPresenter
 ```
 
 ## Example
