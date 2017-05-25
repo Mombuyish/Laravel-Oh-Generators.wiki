@@ -28,7 +28,7 @@ class PostFormatter extends Formatter implements FormatContract
 }
 ```
 
-## Example - Statuable
+## Example - Statusable
 You can use Statusable trait to help you faster building formalize format.
 
 ``` php
