@@ -6,7 +6,7 @@ It can be generating class service.
 
 Extending abstract class service, it will include some useful method.
 
-## example
+## Example
 
 ``` php
 <?php
@@ -23,6 +23,6 @@ class UserService extends Service
 }
 ```
 
-You can see abstract useful methods.
+Extending abstract class service, it will include some useful method.
 
 [Abstract Service](https://github.com/Mombuyish/Laravel-Oh-Generators/wiki/Abstract-Service)
