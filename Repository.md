@@ -22,4 +22,4 @@ class UserRepository extends Repository
 
 Extending abstract class repository, it will include some useful method.
 
-[Abstract Repository](#abstract-repository)
+[Abstract Repository](https://github.com/Mombuyish/Laravel-Oh-Generators/wiki/Abstract-Repository)
