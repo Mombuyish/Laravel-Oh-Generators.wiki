@@ -25,4 +25,4 @@ class UserService extends Service
 
 Extending abstract class service, it will include some useful method.
 
-[Abstract Service](#Abstract-Service)
+[Abstract Service](https://github.com/Mombuyish/Laravel-Oh-Generators/wiki/Abstract-Service)
