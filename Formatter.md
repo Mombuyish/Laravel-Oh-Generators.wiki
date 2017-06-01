@@ -32,6 +32,7 @@ You can use Statusable trait to help you faster building formalize format.
 
 
 Set property `$status = true`, you can get success format.
+`$status` must be boolean, if not you will get exception.
 
 ``` php
 <?php
@@ -111,6 +112,8 @@ use Yish\Generators\Foundation\Format\Formatter;
 class Success extends Formatter implements FormatContract
 {
    use Statusable;
+
+    protected $status = false;
 
     public function code()
     {
