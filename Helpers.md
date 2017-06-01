@@ -16,5 +16,5 @@ format(request(), UserFormatter::class, $data);
 
 ## Example
 ``` php
-transform(UserTransformer, $data);
+transform(UserTransformer::class, $data);
 ```
