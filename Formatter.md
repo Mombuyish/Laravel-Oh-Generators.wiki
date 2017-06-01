@@ -17,9 +17,8 @@ namespace App\Formatters;
 use Illuminate\Http\Request;
 use Yish\Generators\Foundation\Format\FormatContract;
 use Yish\Generators\Foundation\Format\Statusable;
-use Yish\Generators\Foundation\Format\Formatter;
 
-class PostFormatter extends Formatter implements FormatContract
+class PostFormatter implements FormatContract
 {
     public function format(Request $request, $items = [], $message = '', $status = 200)
     {
@@ -31,6 +30,9 @@ class PostFormatter extends Formatter implements FormatContract
 ## Example - Statusable
 You can use Statusable trait to help you faster building formalize format.
 
+
+Set property `$status = true`, you can get success format.
+
 ``` php
 <?php
 
@@ -39,15 +41,16 @@ namespace App\Formatters;
 use Illuminate\Http\Request;
 use Yish\Generators\Foundation\Format\FormatContract;
 use Yish\Generators\Foundation\Format\Statusable;
-use Yish\Generators\Foundation\Format\Formatter;
 
-class PostFormatter extends Formatter implements FormatContract
+class PostFormatter implements FormatContract
 {
     use Statusable;
+
+    protected $status = true;
 }
 ```
 
-By default, when you call `$formatter->format(request(), $items)` you will get success format, if you need failed format, set the property `$status`.
+If not, you can set `false` to get failed format.
 
 ``` php
 <?php
@@ -57,9 +60,8 @@ namespace App\Formatters;
 use Illuminate\Http\Request;
 use Yish\Generators\Foundation\Format\FormatContract;
 use Yish\Generators\Foundation\Format\Statusable;
-use Yish\Generators\Foundation\Format\Formatter;
 
-class PostFormatter extends Formatter implements FormatContract
+class PostFormatter implements FormatContract
 {
     use Statusable;
     
@@ -69,6 +71,7 @@ class PostFormatter extends Formatter implements FormatContract
 ```
 
 If you need customize message, you can do:
+
 ``` php
 <?php
 
@@ -77,9 +80,8 @@ namespace App\Formatters;
 use Illuminate\Http\Request;
 use Yish\Generators\Foundation\Format\FormatContract;
 use Yish\Generators\Foundation\Format\Statusable;
-use Yish\Generators\Foundation\Format\Formatter;
 
-class PostFormatter extends Formatter implements FormatContract
+class PostFormatter implements FormatContract
 {
     use Statusable;
     
@@ -93,7 +95,8 @@ class PostFormatter extends Formatter implements FormatContract
 
 ```
 
-Or you can customize status, you can do:
+Or you can customize status code, you can do:
+
 ``` php
 <?php
 
@@ -116,4 +119,4 @@ class Success extends Formatter implements FormatContract
 }
 ```
 
-If you need to customize you need, check out `Yish\Generators\Foundation\Format\Statusable` get more detial.
+If you need to customize you need, check out `Yish\Generators\Foundation\Format\Statusable` get more detail.
