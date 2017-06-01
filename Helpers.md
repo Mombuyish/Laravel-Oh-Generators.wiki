@@ -10,7 +10,7 @@ Providing helpers method.
 format(request(), UserFormatter::class, $data);
 ```
 
-# transform($instance, $attributes, $method = 'transform')
+# transform($instance, $attributes)
 * $instance => Transformer class.
 * $attributes => Need transform data, maybe array or collection etc.
 
