@@ -7,7 +7,7 @@ Providing helpers method.
 
 ## Example
 ``` php
-format(request(), UserFormatter::class, $data);
+formatter(request(), UserFormatter::class, $data);
 ```
 
 # transform($instance, $attributes)
@@ -16,5 +16,5 @@ format(request(), UserFormatter::class, $data);
 
 ## Example
 ``` php
-transform(UserTransformer::class, $data);
+transformer(UserTransformer::class, $data);
 ```
