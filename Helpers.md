@@ -1,6 +1,6 @@
 Providing helpers method.
 
-# format(Request $request, $instance, $items)
+# formatter(Request $request, $instance, $items)
 * $request => Must instance of `Illuminate\Http\Request`.
 * $instance => Formatter class.
 * $items => data.
@@ -10,7 +10,7 @@ Providing helpers method.
 formatter(request(), UserFormatter::class, $data);
 ```
 
-# transform($instance, $attributes)
+# transformer($instance, $attributes)
 * $instance => Transformer class.
 * $attributes => Need transform data, maybe array or collection etc.
 
