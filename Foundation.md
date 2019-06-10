@@ -8,7 +8,7 @@ It can be generating class foundation.
 ``` php
 <?php
 
-namespace App\Foundations;
+namespace App\Foundation;
 
 class Taggable
 {
